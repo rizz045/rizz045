@@ -9,7 +9,7 @@
 
 - 📫 How to reach me **kdrishabhkd@gmail.com**
 
-- 📄 Know about my experiences [My_Resume](https://drive.google.com/fighebthrhrh6rhrhrhrhegvgkjgfgjv,jbv,gv,jbcjgc,ghu)
+- 📄 Know about my experiences [My_Resume](https://drive.google.com/fighebthrhrh6rhrhrhrhegvgkjgfgjv,jbv,g,jbcjgc,ghu)
 
 - ⚡ Personal fact **"I believe in listening before speaking; whether it's data or people, I’m here to understand."**
 
